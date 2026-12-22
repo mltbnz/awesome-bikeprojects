@@ -129,6 +129,7 @@ Jump to
 * [Safe Cycling Map](https://safecyclingmap.com/) | [GitHub](https://github.com/jakecoppinger/safe-cycling-map) - A map showing how safe a street is for cycling, based on (arbitrary) metrics.
 * [Regenampel](https://regenampel.de/) | [GitHub](https://github.com/jonnyschaefer/radolan) - A web app that tells you when you need to set off on your bike so you arrive without getting wet.
 * [Pedalah](https://pedalah.com/) - A free, no-login cycling route planner for Singapore built on OpenStreetMap and Singapore government open data (LTA cycling paths, NParks park connectors, NEA rain forecast), with options to avoid traffic lights and right turns, loop and hill-climb rides, and curated routes with GPX downloads (closed source).
+* [Velorki](https://velorki.com) | [GitHub](https://github.com/orkitec/velorki) - An open source bike route planner and ride recorder for Android, iOS and the web, built on OpenStreetMap, with routing and turn-by-turn navigation that work offline on the phone.
 
 ## Verkehrszählung
 
