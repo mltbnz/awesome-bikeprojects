@@ -129,6 +129,7 @@ Jump to
 * [Safe Cycling Map](https://safecyclingmap.com/) | [GitHub](https://github.com/jakecoppinger/safe-cycling-map) - A map showing how safe a street is for cycling, based on (arbitrary) metrics.
 * [Regenampel](https://regenampel.de/) | [GitHub](https://github.com/jonnyschaefer/radolan) - A web app that tells you when you need to set off on your bike so you arrive without getting wet.
 * [Pedalah](https://pedalah.com/) - A free, no-login cycling route planner for Singapore built on OpenStreetMap and Singapore government open data (LTA cycling paths, NParks park connectors, NEA rain forecast), with options to avoid traffic lights and right turns, loop and hill-climb rides, and curated routes with GPX downloads (closed source).
+* [Kololoop](https://kololoop.com) - Road cycling route generator for 31 countries in Europe: pick a start, distance and climbing limit and get a loop on paved roads, coloured by gradient. Generating routes is free, no account needed. Built with MapLibre GL JS on OpenFreeMap tiles.
 
 ## Verkehrszählung
 
